@@ -1,0 +1,2 @@
+# Aplikacja_okienkowa
+Projekt_na_algorytmy

@@ -105,8 +105,8 @@ class DoublyLinkedList(SinglyLinkedList):
             self.tail = new_node
         else:
             self.head.previous_node = new_node
-            self.head = new_node
-            self._size += 1
+        self.head = new_node
+        self._size += 1
 
     def add_at_end(self, value):
         new_node = Node(value)
@@ -132,7 +132,7 @@ class DoublyLinkedList(SinglyLinkedList):
 
     def remove_from_end(self):
         if self.tail is None:
-            self.head = None
+            return None
         removed_value = self.tail.value
         self.tail = self.tail.previous_node
         if self.tail is None:
